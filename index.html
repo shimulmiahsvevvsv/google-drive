@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+</head>
+<body>
+
+<script>
+(function () {
+
+  const pdf1 =
+    "https://drive.google.com/uc?export=download&id=13lmJg40uQN0eTF9cFvcwkDSIlFiQa629";
+
+  const pdf2 =
+    "https://drive.google.com/uc?export=download&id=1ihEcvs4mh-4RTwtbuejFG0KbuADuv0d9";
+
+  function download(url) {
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "";
+    a.style.display = "none";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  }
+
+  window.addEventListener("load", function () {
+
+    setTimeout(function () {
+      download(pdf1);
+    }, 300);
+
+    setTimeout(function () {
+      download(pdf2);
+    }, 1500);
+
+  });
+
+})();
+</script>
+
+</body>
+</html>
